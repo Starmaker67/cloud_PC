@@ -1,0 +1,58 @@
+INFO:     Started server process [26128]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8766 (Press CTRL+C to quit)
+2026-12-19 21:06:57,517  INFO      [+] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430: p1_noext
+DEBUG:    = connection is CONNECTING
+DEBUG:    < GET /ws?room_id=p1_noext&role=host&token=cd7b24eda221 HTTP/1.1
+DEBUG:    < host: 127.0.0.1:8766
+DEBUG:    < upgrade: websocket
+DEBUG:    < connection: Upgrade
+DEBUG:    < sec-websocket-key: uE3ZQnFkAQ31GtEm+YsZ6Q==
+DEBUG:    < sec-websocket-version: 13
+DEBUG:    < sec-websocket-extensions: permessage-deflate; client_max_window_bits
+DEBUG:    < user-agent: Python/3.12 websockets/17.4
+INFO:     127.0.0.1:50228 - "WebSocket /ws?room_id=p1_noext&role=host&token=cd7b24eda221" 403
+DEBUG:    > HTTP/1.1 403 Forbidden
+DEBUG:    > Date: Sat, 19 Dec 2026 18:06:57 GMT
+DEBUG:    > Connection: close
+DEBUG:    > Content-Length: 0
+DEBUG:    > Content-Type: text/plain; charset=utf-8
+INFO:     connection rejected (403 Forbidden)
+DEBUG:    > EOF
+2026-12-19 21:06:57,583  INFO      [+] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430: p2_default
+DEBUG:    = connection is CONNECTING
+DEBUG:    < GET /ws?room_id=p2_default&role=host&token=24bfa8a6e0da HTTP/1.1
+DEBUG:    < host: 127.0.0.1:8766
+DEBUG:    < upgrade: websocket
+DEBUG:    < connection: Upgrade
+DEBUG:    < sec-websocket-key: OaU/fkjtm2pmvwuPYQMnig==
+DEBUG:    < sec-websocket-version: 13
+DEBUG:    < sec-websocket-extensions: permessage-deflate; client_max_window_bits
+DEBUG:    < user-agent: Python/3.12 websockets/17.4
+INFO:     127.0.0.1:50230 - "WebSocket /ws?room_id=p2_default&role=host&token=24bfa8a6e0da" 403
+DEBUG:    > HTTP/1.1 403 Forbidden
+DEBUG:    > Date: Sat, 19 Dec 2026 18:06:57 GMT
+DEBUG:    > Connection: close
+DEBUG:    > Content-Length: 0
+DEBUG:    > Content-Type: text/plain; charset=utf-8
+INFO:     connection rejected (403 Forbidden)
+DEBUG:    > EOF
+2026-12-19 21:06:57,583  INFO      [+] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430: p3_noping
+DEBUG:    = connection is CONNECTING
+DEBUG:    < GET /ws?room_id=p3_noping&role=host&token=c169c5a98169 HTTP/1.1
+DEBUG:    < host: 127.0.0.1:8766
+DEBUG:    < upgrade: websocket
+DEBUG:    < connection: Upgrade
+DEBUG:    < sec-websocket-key: VvYl6J9/VAEQiKdfl6NAvw==
+DEBUG:    < sec-websocket-version: 13
+DEBUG:    < sec-websocket-extensions: permessage-deflate; client_max_window_bits
+DEBUG:    < user-agent: Python/3.12 websockets/17.4
+INFO:     127.0.0.1:50232 - "WebSocket /ws?room_id=p3_noping&role=host&token=c169c5a98169" 403
+DEBUG:    > HTTP/1.1 403 Forbidden
+DEBUG:    > Date: Sat, 19 Dec 2026 18:06:57 GMT
+DEBUG:    > Connection: close
+DEBUG:    > Content-Length: 0
+DEBUG:    > Content-Type: text/plain; charset=utf-8
+INFO:     connection rejected (403 Forbidden)
+DEBUG:    > EOF

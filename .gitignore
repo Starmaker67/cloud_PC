@@ -1,0 +1,37 @@
+# CloudPC v2 — Git ignore
+# Зависимости и виртуальное окружение
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Сборка PyInstaller
+*.spec
+*.manifest
+
+# Пользовательские данные (не коммитить!)
+cloud_storage/
+my_cloud_sync/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
+
+# Секреты
+secret_key.txt
+.env

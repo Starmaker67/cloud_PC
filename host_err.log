@@ -1,0 +1,22 @@
+2026-12-19 21:14:12,885  [host]  INFO     ========================================================
+2026-12-19 21:14:12,909  [host]  INFO       CloudPC Host v2
+2026-12-19 21:14:12,909  [host]  INFO       \u042d\u043a\u0440\u0430\u043d:     1920×1280
+2026-12-19 21:14:12,909  [host]  INFO       \u0412\u0438\u0434\u0435\u043e:     1280×720 @ 30fps
+2026-12-19 21:14:12,909  [host]  INFO       WebRTC:    \u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d
+2026-12-19 21:14:12,909  [host]  INFO       \u041e\u0431\u043b\u0430\u043a\u043e:    C:\Users\kov69\OneDrive\client\ProjectsVAS\ProjectsVAS-main\\u0412\u043e\u0432\u0430\\u0414\u0438\u0441\u0442\u0430\u043d\u0446\u0438\u043e\u043d\u043d\u044b\u0439 \u043a\u043e\u043c\u043f\u044c\u044e\u0442\u0435\u0440\my_cloud_sync\cloud_storage
+2026-12-19 21:14:12,909  [host]  INFO       \u041a\u043e\u043c\u043d\u0430\u0442\u0430:   51a9d361
+2026-12-19 21:14:12,909  [host]  INFO       \u0421\u0438\u0433\u043d\u0430\u043b\u0438\u043d\u0433: ws://localhost:8765
+2026-12-19 21:14:12,909  [host]  INFO       MJPEG API: http://0.0.0.0:5000/video_feed
+2026-12-19 21:14:12,909  [host]  INFO     ========================================================
+2026-12-19 21:14:12,909  [host]  INFO     [flask] HTTP API \u0437\u0430\u043f\u0443\u0449\u0435\u043d \u043d\u0430 :5000
+2026-12-19 21:14:12,929  [host]  INFO     WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.103:5000
+2026-12-19 21:14:12,929  [host]  INFO     Press CTRL+C to quit
+2026-12-19 21:14:15,013  [host]  INFO     [ws] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430: 51a9d361
+2026-12-19 21:14:15,013  [host]  INFO     [ws] \u0422\u043e\u043a\u0435\u043d: 85e8a264aee3
+2026-12-19 21:14:15,013  [host]  INFO     [ws] \u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043a ws://localhost:8765 (\u043f\u043e\u043f\u044b\u0442\u043a\u0430 1)...
+2026-12-19 21:14:15,055  [host]  INFO     [ws] \u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0451\u043d \u043a \u0441\u0438\u0433\u043d\u0430\u043b\u044c\u043d\u043e\u043c\u0443 \u0441\u0435\u0440\u0432\u0435\u0440\u0443
+2026-12-19 21:14:16,337  [host]  INFO     [audio] \u0410\u0443\u0434\u0438\u043e\u0437\u0430\u0445\u0432\u0430\u0442 \u0430\u043a\u0442\u0438\u0432\u0438\u0440\u043e\u0432\u0430\u043d
+2026-12-19 21:14:16,337  [host]  INFO     [ws] \u0417\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043d \u043a\u0430\u043a host \u0432 \u043a\u043e\u043c\u043d\u0430\u0442\u0435 51a9d361

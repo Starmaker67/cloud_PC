@@ -1,0 +1,12 @@
+INFO:     127.0.0.1:62913 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62921 - "POST /api/rooms/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56878 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56892 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54529 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57694 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57702 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62482 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49386 - "POST /api/rooms/create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58252 - "POST /api/rooms/join HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57626 - "POST /api/rooms/join HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59161 - "POST /api/rooms/join HTTP/1.1" 404 Not Found

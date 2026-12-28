@@ -1,0 +1,25 @@
+2026-12-21 00:29:22,382  INFO      ========================================================
+2026-12-21 00:29:22,384  INFO        CloudPC Signaling Server v2
+2026-12-21 00:29:22,385  INFO        \u041f\u043e\u0440\u0442: 8765
+2026-12-21 00:29:22,385  INFO        WebSocket: ws://0.0.0.0:8765/ws
+2026-12-21 00:29:22,387  INFO        \u0417\u0434\u043e\u0440\u043e\u0432\u044c\u0435:   http://0.0.0.0:8765/api/health
+2026-12-21 00:29:22,388  INFO      ========================================================
+INFO:     Started server process [10392]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8765 (Press CTRL+C to quit)
+2026-12-21 00:29:28,264  INFO      [+] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430: c3ed396f
+2026-12-21 00:29:28,304  INFO      [H] Host \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0438\u043b\u0441\u044f \u043a \u043a\u043e\u043c\u043d\u0430\u0442\u0435 c3ed396f
+INFO:     127.0.0.1:52030 - "WebSocket /ws?room_id=c3ed396f&role=host&token=1577d36be7b9" [accepted]
+INFO:     connection open
+2026-12-21 00:29:43,752  INFO      [C] Client \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0438\u043b\u0441\u044f \u043a \u043a\u043e\u043c\u043d\u0430\u0442\u0435 c3ed396f
+INFO:     127.0.0.1:52037 - "WebSocket /ws?room_id=c3ed396f&role=client&token=1577d36be7b9" [accepted]
+INFO:     connection open
+2026-12-21 00:29:43,766  INFO      [\u2713] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 c3ed396f: host + client \u0441\u043e\u0435\u0434\u0438\u043d\u0435\u043d\u044b!
+2026-12-21 00:29:58,803  INFO      [-] Client \u043e\u0442\u043a\u043b\u044e\u0447\u0438\u043b\u0441\u044f \u043e\u0442 \u043a\u043e\u043c\u043d\u0430\u0442\u044b c3ed396f
+2026-12-21 00:29:58,809  INFO      [-] Host \u043e\u0442\u043a\u043b\u044e\u0447\u0438\u043b\u0441\u044f \u043e\u0442 \u043a\u043e\u043c\u043d\u0430\u0442\u044b c3ed396f
+2026-12-21 00:29:58,809  INFO      [×] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 c3ed396f \u0443\u0434\u0430\u043b\u0435\u043d\u0430
+2026-12-21 00:30:00,850  INFO      [+] \u041a\u043e\u043c\u043d\u0430\u0442\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430 host'\u043e\u043c \u043f\u0440\u0438 WebSocket-\u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0438: c3ed396f
+2026-12-21 00:30:00,850  INFO      [H] Host \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0438\u043b\u0441\u044f \u043a \u043a\u043e\u043c\u043d\u0430\u0442\u0435 c3ed396f
+INFO:     127.0.0.1:61124 - "WebSocket /ws?room_id=c3ed396f&role=host&token=1577d36be7b9" [accepted]
+INFO:     connection open

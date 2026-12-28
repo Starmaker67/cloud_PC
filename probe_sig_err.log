@@ -1,0 +1,12 @@
+2026-12-19 21:04:11,371  INFO      ========================================================
+2026-12-19 21:04:11,371  INFO        CloudPC Signaling Server v2
+2026-12-19 21:04:11,371  INFO        \u041f\u043e\u0440\u0442: 8765
+2026-12-19 21:04:11,371  INFO        WebSocket: ws://0.0.0.0:8765/ws
+2026-12-19 21:04:11,383  INFO        \u0417\u0434\u043e\u0440\u043e\u0432\u044c\u0435:   http://0.0.0.0:8765/api/health
+2026-12-19 21:04:11,383  INFO      ========================================================
+INFO:     Started server process [31840]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8765): [winerror 10048] \u043e\u0431\u044b\u0447\u043d\u043e \u0440\u0430\u0437\u0440\u0435\u0448\u0430\u0435\u0442\u0441\u044f \u0442\u043e\u043b\u044c\u043a\u043e \u043e\u0434\u043d\u043e \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0430\u0434\u0440\u0435\u0441\u0430 \u0441\u043e\u043a\u0435\u0442\u0430 (\u043f\u0440\u043e\u0442\u043e\u043a\u043e\u043b/\u0441\u0435\u0442\u0435\u0432\u043e\u0439 \u0430\u0434\u0440\u0435\u0441/\u043f\u043e\u0440\u0442)
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
